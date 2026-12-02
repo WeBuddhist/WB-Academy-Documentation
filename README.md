@@ -31,6 +31,7 @@ Once you're set up, refer to these documents for specific administrative tasks a
 - 🔀 [17. MFE Header Versioning (Post-Ulmo)](17-mfe-header-versioning.md)
 - 📚 [18. Catalog MFE — Local & Server Setup](18-catalog-mfe-usage-and-page-differences.md)
 - 🛠️ [19. Studio Extension MFE — Local & Staging Setup](19-studio-extension-setup.md)
+- 🎙️ [20. Studio Tool Service — Local & Server Setup](20-studio-tool-service-setup.md)
 
 ---
 
