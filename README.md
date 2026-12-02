@@ -30,6 +30,7 @@ Once you're set up, refer to these documents for specific administrative tasks a
 - 🌐 [15. MFE Localization & Translation Setup](15-mfe-localization-translations.md)
 - 🔀 [17. MFE Header Versioning (Post-Ulmo)](17-mfe-header-versioning.md)
 - 📚 [18. Catalog MFE — Local & Server Setup](18-catalog-mfe-usage-and-page-differences.md)
+- 🛠️ [19. Studio Extension MFE — Local & Staging Setup](19-studio-extension-setup.md)
 
 ---
 
@@ -53,6 +54,7 @@ A Django plugin extending core functionality with WeBuddhist Academy-specific ba
 - [Learning](https://github.com/OpenPecha/frontend-app-learning)
 - [Learner Dashboard](https://github.com/OpenPecha/frontend-app-learner-dashboard)
 - [Catalog](https://github.com/OpenPecha/frontend-app-catalog)
+- [Studio Extension](https://github.com/Webuddhist-tech/frontend-app-studio-extension)
 - [ORA (Open Response Assessment)](https://github.com/OpenPecha/frontend-app-ora)
 - [Profile](https://github.com/OpenPecha/frontend-app-profile)
 - [Frontend Component - Footer](https://github.com/OpenPecha/frontend-component-footer)
